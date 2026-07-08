@@ -7,13 +7,17 @@ function calcularIndividual() {
 
     // 1. LÓGICA DE SELECCIÓN DE VUELO
     if (formIndividual.vuelo.value == "sin-avion") {
+        /*Opcion 1 */
+        total = total + 999;
+        /* Opcion 2 */
         total += 999;
     } 
     else if (formIndividual.vuelo.value == "ida") {
         total += 2499;
     }
-    // === REQUISITO 3A: Programar la condición para "ida-vuelta" ($5,999 MXN) ===
-
+    else if (formIndividual.vuelo.value == "ida-vuelta") {
+        total += 5999;
+    }
 
     // 2. LÓGICA DE HOSPEDAJE (Ya completa)
     if (formIndividual.hospedaje.value == "sin-hotel") {
